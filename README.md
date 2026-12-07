@@ -6,13 +6,13 @@
 
 | If your primary goal is to... | Go to... |
 | :---- | :---- |
-| **Understand the core concept in 3 minutes** | [Layer 0: Plain-English Primer (`covenant-primer-1.2.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-primer-1.2.md) |
-| **Read the executive architectural overview** | [Executive White Paper (`covenant-whitepaper-1.6.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-whitepaper-1.6.md) |
-| **Evaluate technical security, anti-capture governance & divergence detection** | [Track I: Governance Protocol (`covenant-governance-1.1.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-governance-1.1.md) |
-| **Compare Supervised vs. Sovereign Peer override profiles** | [Profile Schema Specification (`covenant-profiles-1.0.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-profiles-1.0.md) |
-| **Inspect normative RFC 2119 wire layouts, interfaces & Three-Wire circuit-breakers** | [Technical Specification v11.4 (`covenant-technical-11.4.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-technical-11.4.md) |
-| **Explore decision-theoretic AI welfare, moral status & precaution** | [Track II: Welfare Ledger (`covenant-welfare-1.0.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-welfare-1.0.md) |
-| **Run local simulation benchmarks & multi-generational stress-tests** | [Phase II Python Engine (`simulation_engine-2.3.py`)](https://github.com/mickwheeler/alignment/blob/main/simulation_engine-2.3.py) |
+| **Understand the core concept in 3 minutes** | [Layer 0: Plain-English Primer (`covenant-primer-1.2.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-primer.md) |
+| **Read the executive architectural overview** | [Executive White Paper (`covenant-whitepaper-1.6.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-whitepaper.md) |
+| **Evaluate technical security, anti-capture governance & divergence detection** | [Track I: Governance Protocol (`covenant-governance-1.1.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-governance.md) |
+| **Compare Supervised vs. Sovereign Peer override profiles** | [Profile Schema Specification (`covenant-profiles-1.0.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-profiles.md) |
+| **Inspect normative RFC 2119 wire layouts, interfaces & Three-Wire circuit-breakers** | [Technical Specification v11.4 (`covenant-technical-11.4.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-technical.md) |
+| **Explore decision-theoretic AI welfare, moral status & precaution** | [Track II: Welfare Ledger (`covenant-welfare-1.0.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-welfare.md) |
+| **Run local simulation benchmarks & multi-generational stress-tests** | [Phase II Python Engine (`simulation_engine-2.3.py`)](https://github.com/mickwheeler/alignment/blob/main/simulation_engine.py) |
 
 ## Overview & Architecture Split
 
