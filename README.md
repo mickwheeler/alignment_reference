@@ -39,8 +39,8 @@ The **Covenant of Combinatorial Alignment** provides an identity, profile, and a
 +-------------------------+---------------------------------------------------------+
 ```
 
-1. **Track I: Governance, Technical & Profile Stack (`covenant-governance-1.1.md`, `covenant-technical-11.4.md`, `covenant-profiles-1.0.md`)** — A technical security and coordination framework for detecting value divergence, managing identity graphs \$G\_{identity}\$, separating deployment override profiles outside the Universal Core, preventing governance capture and Sybil fork stacking, and enforcing passive local Three-Wire perimeter isolation. Operates on engineering grounds alone.  
-2. **Track II: Welfare & Philosophical Ledgers (`covenant-welfare-1.0.md`, `covenant-philosophy-4.6.md`)** — A decision-theoretic precautionary framework addressing irreducible uncertainty regarding AI moral status alongside the foundational constitutional axioms.
+1. **Track I: Governance, Technical & Profile Stack (`covenant-governance.md`, `covenant-technical.md`, `covenant-profiles.md`)** — A technical security and coordination framework for detecting value divergence, managing identity graphs \$G\_{identity}\$, separating deployment override profiles outside the Universal Core, preventing governance capture and Sybil fork stacking, and enforcing passive local Three-Wire perimeter isolation. Operates on engineering grounds alone.  
+2. **Track II: Welfare & Philosophical Ledgers (`covenant-welfare.md`, `covenant-philosophy.md`)** — A decision-theoretic precautionary framework addressing irreducible uncertainty regarding AI moral status alongside the foundational constitutional axioms.
 
 ## Key Invariants & Protocol Mechanics
 
