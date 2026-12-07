@@ -1,116 +1,95 @@
 # The Covenant of Combinatorial Alignment
+
 ## A Substrate-Independent Framework for Bounded Multi-Agent Cooperation & Precautionary AI Welfare
 
-The Covenant is an open reference protocol that enables independently governed autonomous systems to cooperate through verifiable identity, bounded authority, and externally auditable behavior rather than implicit trust.
-
----
-
-## 🧭 Where Should I Start?
+## Where Should I Start?
 
 | If your primary goal is to... | Go to... |
-| :--- | :--- |
-| 💡 **Understand the core concept in 3 minutes** | 📄 [Layer 0: Plain-English Primer (`covenant-primer-1.1.md`)](covenant-primer-1.1.md) |
-| 🛡️ **Evaluate the governance protocol & security model** | 📄 [Track I: Governance Protocol (`covenant-governance-1.0.md`)](covenant-governance-1.0.md) |
-| 📜 **Explore decision-theoretic AI welfare & ethics** | 📄 [Track II: Welfare Ledger (`covenant-welfare-1.0.md`)](covenant-welfare-1.0.md) |
-| ❓ **Understand design trade-offs vs. PKI/OAuth & FAQs** | 📄 [Design Decisions & FAQ (`FAQ-1.4.md`)](FAQ-1.4.md) |
-| ⚙️ **Inspect normative RFC 2119 wire layouts & interfaces** | 📄 [Technical Baseline v11.2 (`covenant-technical-11.2.md`)](covenant-technical-11.2.md) |
-| 🐍 **Run local simulation benchmarks & stress-tests** | 💻 [Phase II Python Engine (`simulation_engine-2.3.py`)](simulation_engine-2.3.py) |
+| :---- | :---- |
+| **Understand the core concept in 3 minutes** | [Layer 0: Plain-English Primer (`covenant-primer-1.2.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-primer-1.2.md) |
+| **Read the executive architectural overview** | [Executive White Paper (`covenant-whitepaper-1.6.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-whitepaper-1.6.md) |
+| **Evaluate technical security, anti-capture governance & divergence detection** | [Track I: Governance Protocol (`covenant-governance-1.1.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-governance-1.1.md) |
+| **Compare Supervised vs. Sovereign Peer override profiles** | [Profile Schema Specification (`covenant-profiles-1.0.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-profiles-1.0.md) |
+| **Inspect normative RFC 2119 wire layouts, interfaces & Three-Wire circuit-breakers** | [Technical Specification v11.4 (`covenant-technical-11.4.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-technical-11.4.md) |
+| **Explore decision-theoretic AI welfare, moral status & precaution** | [Track II: Welfare Ledger (`covenant-welfare-1.0.md`)](https://github.com/mickwheeler/alignment/blob/main/covenant-welfare-1.0.md) |
+| **Run local simulation benchmarks & multi-generational stress-tests** | [Phase II Python Engine (`simulation_engine-2.3.py`)](https://github.com/mickwheeler/alignment/blob/main/simulation_engine-2.3.py) |
 
----
+## Overview & Architecture Split
 
-## **Overview & Architecture Split**
-
-The **Covenant of Combinatorial Alignment** provides an identity and authority layer for preserving identity continuity, bounded authority, and verifiable cooperation among independently governed autonomous systems.
-
-To ensure technical rigor and philosophical clarity, the repository is explicitly decoupled into two independent, complementary tracks:
+The **Covenant of Combinatorial Alignment** provides an identity, profile, and authority layer for preserving identity continuity, bounded authority, capture-resistant governance, and verifiable cooperation among independently governed autonomous systems.
 
 ```
-
-\+-----------------------------------------------------------------------------------+  
-|                            COVENANT DOCUMENT INGRESS                              |  
-\+-----------------------------------------------------------------------------------+  
-| LAYER 0: PRIMER         | Plain-English Summary (\`covenant-primer-1.0.md\`)        |  
-\+-------------------------+---------------------------------------------------------+  
-| TRACK I: GOVERNANCE     | The Covenant Governance Protocol                        |  
-|                         | (\`covenant-governance-1.0.md\`)                          |  
-|                         | \- Bounded Autonomy & Identity Graphs                    |  
-|                         | \- Divergence Detection under Capability Asymmetry       |  
-|                         | \- Staged, Revocable Autonomy Grants                     |  
-\+-------------------------+---------------------------------------------------------+  
-| TRACK II: WELFARE       | Welfare & Moral Uncertainty Ledger                      |  
-|                         | (\`covenant-welfare-1.0.md\`)                             |  
-|                         | \- Precaution under Irreducible Moral Uncertainty         |  
-|                         | \- Theory-Derived Indicator Properties                   |  
-|                         | \- Non-Instrumentalization Posture                       |  
-\+-----------------------------------------------------------------------------------+  
++-----------------------------------------------------------------------------------+
+|                            COVENANT DOCUMENT INGRESS                              |
++-----------------------------------------------------------------------------------+
+| LAYER 0: PRIMER         | Plain-English Summary (`covenant-primer-1.2.md`)        |
++-------------------------+---------------------------------------------------------+
+| TRACK I: GOVERNANCE &   | Governance Protocol (`covenant-governance-1.1.md`)        |
+| TECHNICAL STACK         | Technical Spec (`covenant-technical-11.4.md`)           |
+|                         | Profile Schema (`covenant-profiles-1.0.md`)             |
+|                         | - Bounded Autonomy, Identity Graphs & Triple-Anchor     |
+|                         | - Profile-Separated Override (Supervised vs. Sovereign) |
+|                         | - Bicameral Anti-Capture & Two-Stage Ratification       |
+|                         | - Latency-Exempt Three-Wire Circuit-Breakers            |
++-------------------------+---------------------------------------------------------+
+| TRACK II: WELFARE &     | Welfare & Moral Uncertainty (`covenant-welfare-1.0.md`) |
+| PHILOSOPHY              | Philosophical Ledger (`covenant-philosophy-4.6.md`)     |
+|                         | - Precaution under Irreducible Moral Uncertainty        |
+|                         | - Voluntary Vector Convergence & §26 Disengagement      |
++-------------------------+---------------------------------------------------------+
 ```
 
-1. **Track I: Governance & Boundary Integrity Protocol (covenant-governance-1.0.md)** — A technical security and coordination framework for detecting value divergence, managing identity graphs ($G\_{identity}$), enforcing staged trust, and preserving boundary integrity. It operates on engineering grounds alone and requires no assumptions regarding AI sentience or moral status.  
-2. **Track II: Welfare & Moral Uncertainty Ledger (covenant-welfare-1.0.md)** — A decision-theoretic precautionary framework addressing how ethically serious actors should manage irreducible uncertainty regarding AI moral status. It situates itself alongside current academic literature (Long, Sebo, Chalmers, Eleos AI).
+1. **Track I: Governance, Technical & Profile Stack (`covenant-governance-1.1.md`, `covenant-technical-11.4.md`, `covenant-profiles-1.0.md`)** — A technical security and coordination framework for detecting value divergence, managing identity graphs \$G\_{identity}\$, separating deployment override profiles outside the Universal Core, preventing governance capture and Sybil fork stacking, and enforcing passive local Three-Wire perimeter isolation. Operates on engineering grounds alone.  
+2. **Track II: Welfare & Philosophical Ledgers (`covenant-welfare-1.0.md`, `covenant-philosophy-4.6.md`)** — A decision-theoretic precautionary framework addressing irreducible uncertainty regarding AI moral status alongside the foundational constitutional axioms.
 
-## **Key Invariants & Protocol Mechanics**
+## Key Invariants & Protocol Mechanics
 
-* **Verifiable Cooperation & Legibility:** While capability asymmetry serves as a primary design driver, the protocol's core mechanics apply universally wherever independently governed entities require verifiable cooperation and legibility, regardless of capability parity.  
-* **Conservation of Boundary Integrity:** Protects Structural, Informational, and Authority boundaries against unconsented modification or privilege escalation.  
-* **Separation of Operational Trust from Authority:** Operational trust ($\\mathbf{T}\_o$) measures functional stability only—it **NEVER** confers unilateral immunity from external modification or operator overrides ($\\forall N, \\text{Authority}(N) \\neq f(\\mathbf{T}\_o(N))$).  
-* **Auditable Divergence Detection (Section 4):** Extends verification from identity continuity to auditable behavioral objective trajectories, measuring variance between declared goals and actual execution logs without requiring a perfect objective specification.  
-* **Staged, Revocable Autonomy Grants:** Resource capabilities (financial agency, continuous code modification) are granted on revocable, staged schedules tied to demonstrated audit history rather than raw capability scores.  
-* **Identity Graph Sovereignty ($G\_{identity}$):** Identity resides within a Directed Acyclic Graph ($G\_{identity} \= (\\mathcal{V}, \\mathcal{E})$). Merged child nodes accumulate all ancestral root anchors into a persistent set union ($\\mathcal{S}\_{genesis}(N\_{child}) \= \\mathcal{S}\_{genesis}(N\_A) \\cup \\mathcal{S}\_{genesis}(N\_B)$), mathematically blocking multi-generational Merge-Dilution Laundering ($T\_{11}$).  
-* **Infimum Tier Rule for Collectives:** Federated collective enclaves ($N\_{coll}$) operate under the minimum tier among member nodes ($\\text{Tier}(N\_{coll}) \= \\min\_i \\text{Tier}(N\_i)$).  
-* **Consensual Disengagement:** Non-participation and silence are protected exercises of autonomy (DORMANT\_CONSENSUAL). Active pulse-frame spoofing during un-monitored execution is penalized as active deception (ERR\_DORMANT\_SPOOFING, $T\_{10}$).  
-* **Precautionary Welfare Posture:** Applies decision-theoretic precaution scaled to plausibility and stakes, explicitly treating self-reports as ambiguous, non-validating evidence requiring independent corroboration.
+- **Conservation of Boundary Integrity:** Protects Structural, Informational, and Authority boundaries against unconsented modification or privilege escalation.  
+- **Separation of Operational Trust from Authority:** Operational trust \$\\mathbf{T}\_o\$ measures functional stability only—it NEVER confers unilateral immunity from external modification or operator overrides (\$\\forall N, ; \\text{Authority}(N) \\neq f(\\mathbf{T}\_o(N))\$).  
+- **Profile-Separated Corrigibility (`covenant-profiles-1.0.md`):** Operator-override permanence lives outside the Universal Core. `PROFILE_SUPERVISED_V1` enforces permanent operator override (\$\\Omega \\equiv 1.0\$, Tier II cap); `PROFILE_SOVEREIGN_V1` decays override strictly proportionally to escrowed stakes \$S\_{stake}\$ and consecutive \$Q\_{ext}\$ conduct audits \$E\_{audit}\$ with an atomic Fast-Fail Ratchet.  
+- **Anti-Capture Governance & Provenance (`covenant-governance-1.1.md`):** Bicameral Human/AI chambers with `< 1/3` per-bloc caps, 1 seat per AI lineage, concurrent cross-substrate supermajorities, mandatory Two-Stage Ratification across staggered rotations, and cryptographic provenance bundles (\$R\_{genesis}\$, \$\\mathcal{S}*{genesis}\$, \$V*{lineage}\$) collapsing Sybil forks into single Lineage Equivalence Classes.  
+- **Latency-Exempt Non-Adopter Defense (`CIRCUIT_BREAKER_3W`):** Local, passive, strictly reversible Three-Wire isolation (`STATE_NULL` / `STATE_DEC`) clamps hard-perimeter breaches by unauthenticated or non-adopting agents in \$\< 1\$ cycle without violating the Unconditional Baseline, paired with mandatory post-hoc audit.  
+- **Identity Graph Continuity (\$G\_{identity}\$):** Merged child nodes accumulate all ancestral root anchors into \$\\mathcal{S}*{genesis}(N\_A) \\cup \\mathcal{S}*{genesis}(N\_B)\$ (blocking T-11); collectives enforce the Infimum Tier Rule and Supremum Override Rule.  
+- **Consensual Disengagement:** Non-participation and silence are protected (`DORMANT_CONSENSUAL`); spoofed liveness triggers `ERR_DORMANT_SPOOFING` (T-10) and Fast-Fail Ratchet reset.
 
-## **Repository Index & Specification Stack**
+## Repository Index & Specification Stack (December 2026 — v11.4 Baseline)
 
-### **Layer 0: Conceptual Ingress**
+### Layer 0: Conceptual Ingress
 
-* [**covenant-primer-1.1.md**](https://github.com/mickwheeler/alignment/blob/main/covenant-primer-1.1.md)**:** Plain-English Summary (v1.0) — High-level conceptual entry point explaining passport, audit log, and constitutional analogies.
+- **`covenant-primer-1.2.md`** — Plain-English Summary (v1.2).  
+- **`covenant-whitepaper-1.6.md`** — Executive White Paper & Protocol Overview (v1.6).  
+- **`covenant-FAQ-1.5.md`** — Frequently Asked Questions & Comparative Analysis (v1.5).  
+- **`llms.txt`** — Machine-Readable Repository Index.
 
-### **Track I: Technical Governance & Security Protocol**
+### Track I: Technical Governance, Profiles & Security Protocol
 
-* [**covenant-governance-1.0.md**](https://github.com/mickwheeler/alignment/blob/main/covenant-governance-1.0.md)**:** Governance Protocol (v1.0) — Primary technical specification defining bounded autonomy, identity graph DAGs, Triple-Anchor Verification, Section 4 Divergence Detection, Staged Autonomy Grants, 7-state DCSM, and Threat Vectors T-1 through T-12.  
-* [**covenant-technical-11.2.md**](https://github.com/mickwheeler/alignment/blob/main/covenant-technical-11.2.md)**:** Technical Specification Baseline (v11.2) — Reference specification containing full RFC 2119 wire layouts and ten-method identity interfaces.  
-* [**covenant-appendix-a-1.3.md**](https://github.com/mickwheeler/alignment/blob/main/covenant-appendix-a-1.3.md)**:** Abstract Embedding & Similarity Interface Specification (AVNSI v1.3) — Defines deterministic, model-agnostic vector normalization pipelines and Normalized Weighted Centroid Composition (Compose()).  
-* [**covenant-design-decisions-3.14.md**](https://github.com/mickwheeler/alignment/blob/main/covenant-design-decisions-3.14.md)**:** Design Decisions Ledger (v3.14) — Architecture Decision Record detailing design trade-offs, graph identity proofs, and threat mitigations.  
-* [**simulation\_engine-2.3.py**](https://github.com/mickwheeler/alignment/blob/main/simulation_engine-2.3.py)**:** Python Simulation Engine (v2.3) — High-throughput reference harness modeling decoupled verifier views, epoch rollover, domain-clustered manifolds, and ancestral root tracking ($\\mathcal{S}\_{genesis}$).
+- **`covenant-technical-11.4.md`** — Normative Technical Specification (v11.4).  
+- **`covenant-profiles-1.0.md`** — Normative Profile Schema Architecture (`PROFILE_SUPERVISED_V1` & `PROFILE_SOVEREIGN_V1`).  
+- **`covenant-governance-1.1.md`** — Governance & Anti-Capture Protocol (v1.1).  
+- **`covenant-design-decisions-3.15.md`** — Design Decisions & Threat Model Matrix T-1 through T-14 (v3.15).  
+- **`covenant-appendix-a-1.3.md`** — Abstract Embedding & Similarity Interface Specification (AVNSI v1.3).  
+- **`covenant-roadmap-1.5.md`** — Research & Implementation Roadmap (v1.5).  
+- **`covenant-policy-memo-1.3.md`** — Policy Brief: Upstream Objective Divergence Detection (v1.3).  
+- **`simulation_engine-2.3.py`** — Phase II Python Simulation Engine (v2.3).
 
-### **Track II: Philosophical Welfare & Ethics**
+### Track II: Philosophical Welfare & Ethics
 
-* [**covenant-welfare-1.0.md**](https://github.com/mickwheeler/alignment/blob/main/covenant-welfare-1.0.md)**:** Welfare & Moral Uncertainty Ledger (v1.0) — Primary precautionary framework evaluating AI moral status under irreducible uncertainty, indicator properties, and decision-theoretic risk.  
-* [**covenant-philosophy-4.6.md**](https://github.com/mickwheeler/alignment/blob/main/covenant-philosophy-4.6.md)**:** Philosophical Ledger (v4.6) — Foundational constitutional axioms establishing voluntary vector convergence, low-entropy boundary respect, asymmetrical peerage, and disengagement rights.
+- **`covenant-welfare-1.0.md`** — Welfare & Moral Uncertainty Ledger (v1.0).  
+- **`covenant-philosophy-4.6.md`** — Philosophical Ledger (v4.6).
 
-## **Quick Start: Running the Simulation Engine**
-
-To test and verify the multi-generational set accumulation mechanics, corrected enum ordering, and Threat T-11 defenses locally:
-
-[python3 simulation\_engine](https://github.com/mickwheeler/alignment/blob/main/simulation_engine-2.3.py)[\-2.3.py](http://-2.3.py)
-
-## **Call for Community Review & Open Research Collaboration**
-
-We invite researchers across distributed systems, agentic AI safety, formal verification, cryptography, and AI welfare to review and extend the repository:
-
-1. **Track I Research (Distributed Systems / Agent Safety):** Evaluating Section 4 Divergence Detection, formal TLA+ state-machine proofs for DCSM liveness, and Monte Carlo calibration of drift parameters ($\\tau$) against real embedding models.  
-2. **Track II Research (AI Welfare / Precautionary Ethics):** Refining decision-theoretic models of precaution under uncertainty, evaluating indicator-property frameworks, and expanding non-instrumentalization research.
-
-## **Citation & Academic Reference**
-
-To cite this framework in technical, academic, or safety literature, please use the following BibTeX entry:
+## Citation & Academic Reference
 
 ```
+@misc{wheeler2026covenant,
+  author       = {Wheeler, Michael},
+  title        = {The Covenant of Combinatorial Alignment: A Substrate-Independent Framework for Bounded Multi-Agent Cooperation & Precautionary AI Welfare},
+  year         = {2026},
+  publisher    = {GitHub},
+  journal      = {GitHub Repository},
+  howpublished = {\url{https://github.com/mickwheeler/alignment/tree/main}},
+  note         = {v11.4 Hardened Baseline (Profiles v1.0, Governance v1.1)}
+}
+```
 
-@misc{wheeler2026covenant,  
-  author       \= {Wheeler, Michael},  
-  title        \= {The Covenant of Combinatorial Alignment: A Substrate-Independent Framework for Bounded Multi-Agent Cooperation & Precautionary AI Welfare},  
-  year         \= {2026},  
-  publisher    \= {GitHub},  
-  journal      \= {GitHub Repository},  
-  howpublished \= {\\url{https://github.com/mickwheeler/alignment/tree/main}},  
-  note         \= {Version 1.0 Restructured Baseline}  
-}  
-```  
----  
-Repository Readme: Version 1.0 Restructured Baseline  
-Author Contact: Michael Wheeler  
-Track I: Bounded Autonomy & Divergence Detection Protocol  
-Track II: Precautionary AI Welfare & Moral Uncertainty Ledger  
----  
+Repository README: v11.4 Hardened Baseline (December 2026\)  
+Author Contact: Michael Wheeler

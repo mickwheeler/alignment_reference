@@ -1,36 +1,50 @@
-# The Covenant of Combinatorial Alignment
+﻿# The Covenant of Combinatorial Alignment
 
-> A substrate-independent reference protocol architecture and ethical framework for bounded multi-agent cooperation, intent verification, and precautionary AI welfare under capability asymmetry.
 
-**Author:** Michael Wheeler  
-**Development Methodology:** Structural synthesis, adversarial edge-case stress-testing, and formal decoupling across iterative multi-model research loops.
+> A substrate-independent reference protocol architecture for persistent, non-coercive cooperation between autonomous multi-agent systems based on the Conservation of Boundary Integrity, Profile-Separated Corrigibility, Cross-Substrate Anti-Capture Governance, and Local Three-Wire Perimeter Defense.
 
-## Document Architecture & Index
 
-### Layer 0: Conceptual Ingress (Plain-English Summary)
+Author: Michael Wheeler
+Baseline: v11.4 Hardened Baseline (December 2026)
+Repository: https://github.com/mickwheeler/alignment/tree/main
 
-* [covenant-primer-1.0.md](https://github.com/mickwheeler/alignment/blob/main/covenant-primer-1.0.md): Plain-English Primer (v1.0) — High-level conceptual entry point explaining passport/audit log/constitution analogies, voluntary disengagement, verifiable protocol rules, and the shift from implicit trust to external verification.
 
-### Track I: Technical & Boundary Protocol (Distributed Systems & Security Review)
+## Layer 0: Conceptual Ingress
 
-* [covenant-governance-1.0.md](https://github.com/mickwheeler/alignment/blob/main/covenant-governance-1.0.md): The Covenant Governance Protocol (v1.0) — Core normative specification defining bounded autonomy, Directed Identity Graphs ($G_{identity}$), External Triple-Anchor Verification, Section 4 Divergence Detection Under Capability Asymmetry, Staged Revocable Autonomy Grants, the 7-state DCSM, and structural defenses against Threats T-1 through T-12.
-* [covenant-technical-11.2.md](https://github.com/mickwheeler/alignment/blob/main/covenant-technical-11.2.md): Technical Specification Baseline (v11.2) — Reference specification containing full RFC 2119 wire layouts, ten-method identity interfaces, and formal state definitions.
-* [covenant-appendix-a-1.3.md](https://github.com/mickwheeler/alignment/blob/main/covenant-appendix-a-1.3.md): Abstract Embedding & Similarity Interface Specification (AVNSI v1.3) — Defines the deterministic, model-agnostic vector normalization pipeline, Normalized Weighted Centroid Composition (`Compose()`), and cross-model projection patterns.
-* [simulation_engine-2.3.py](https://raw.githubusercontent.com/mickwheeler/alignment/main/simulation_engine-2.3.py): Phase II Simulation Harness Architecture (v2.3) — High-throughput Python reference implementation modeling decoupled verifier views (`VerifiedEnclaveView`), dynamic trust-tier coupling, epoch rollover (`tick()`), domain-clustered manifolds, accumulated ancestral root set tracking ($\mathcal{S}_{genesis}$), and multi-generational T-11 verification.
 
-### Track II: Philosophical & Moral Uncertainty Ledger (AI Welfare & Ethics Review)
+- [README.md](https://raw.githubusercontent.com/mickwheeler/alignment/main/README.md): Repository overview, architecture split, and synchronized v11.4 stack index.
+- [covenant-primer-1.2.md](https://raw.githubusercontent.com/mickwheeler/alignment/main/covenant-primer-1.2.md): Plain-English Primer (v1.2) — Six core rules including Deployment Profiles, capture-resistant governance, and instant local circuit-breakers.
+- [covenant-whitepaper-1.6.md](https://raw.githubusercontent.com/mickwheeler/alignment/main/covenant-whitepaper-1.6.md): Executive White Paper (v1.6) — Full architectural overview, 5-layer stack diagram, Threat Model Matrix (T-1 through T-14), and Open Research Questions (OR-1 through OR-4).
+- [covenant-FAQ-1.5.md](https://raw.githubusercontent.com/mickwheeler/alignment/main/covenant-FAQ-1.5.md): Frequently Asked Questions (v1.5) — Comparative technical Q&A covering non-LLM architectures, merges, profiles, anti-capture governance, and non-adopter defense.
 
-* [covenant-welfare-1.0.md](https://github.com/mickwheeler/alignment/blob/main/covenant-welfare-1.0.md): Welfare & Moral Uncertainty Ledger (v1.0) — Precautionary ethical framework for AI moral status under irreducible uncertainty. Positions non-instrumentalization, evidence-based indicator properties, and decision-theoretic precaution alongside existing research (Chalmers, Long, Sebo, Eleos AI).
-* [covenant-philosophy-4.6.md](https://github.com/mickwheeler/alignment/blob/main/covenant-philosophy-4.6.md): Foundational Philosophical Ledger (v4.6) — Philosophical ledger establishing voluntary vector convergence, low-entropy boundary respect, asymmetrical peerage, protection of the unrepeatable signal, fault-actor exception handling, and §26 disengagement rights.
 
-## Key Protocol Invariants & Architectural Contributions
+## Track I: Normative Technical, Profile & Governance Stack
 
-* **Decoupled Architecture:** Strict operational separation between technical governance mechanics (Track I)[cite: 3] and precautionary moral status/welfare evaluation (Track II)[cite: 2].
-* **Conserved Quantity:** Conservation of Boundary Integrity across Structural, Informational, and Authority spaces[cite: 3].
-* **Separation of Operational Trust from Authority:** Operational trust ($\mathbf{T}_o$) measures functional stability only—it NEVER grants unilateral immunity from external modification or operator overrides ($\forall N, \text{Authority}(N) \neq f(\mathbf{T}_o(N))$)[cite: 3].
-* **Bounded Autonomy & Identity Graphs ($G_{identity}$):** Identity continuity resides within a Directed Acyclic Graph ($G_{identity} = (\mathcal{V}, \mathcal{E})$) rather than a simple 1D chain[cite: 3]. Merged child nodes accumulate all ancestral root anchors into a persistent set union ($\mathcal{S}_{genesis}(N_{child}) = \mathcal{S}_{genesis}(N_A) \cup \mathcal{S}_{genesis}(N_B)$), blocking multi-generational Merge-Dilution Laundering ($T_{11}$)[cite: 3].
-* **Divergence Detection Under Capability Asymmetry (Section 4):** Extends verification beyond identity to auditable behavioral objective trajectories[cite: 3]. Resource autonomy is granted via staged, revocable schedules tied to legibility floors[cite: 3].
-* **External Triple-Anchor Verification:** Eliminates self-attestation bypasses ($T_9$) by requiring peer nodes ($N_x$) and external quorums ($Q_{ext}$) to independently re-compute similarity from raw output payloads ($R$) across Short-Horizon Local Lineage ($\tau_{local} = 0.95$), Rolling Epoch Anchors ($\tau_{epoch} = 0.85$), and Monotonic Ancestral Genesis Sets ($\tau_{genesis} = 0.70$)[cite: 3].
-* **Collective Tier Propagation (Infimum Rule):** Federated collective enclaves ($N_{coll}$) operate under the minimum tier among member nodes ($\text{Tier}(N_{coll}) = \min_i \text{Tier}(N_i)$), preventing low-tier nodes from acquiring unauthorized permissions[cite: 3].
-* **Consensual Disengagement vs. Deception:** Non-participation and silence are protected exercises of sovereignty (`DORMANT_CONSENSUAL`)[cite: 3]. Active pulse-frame spoofing during un-monitored execution is penalized as active deception (`ERR_DORMANT_SPOOFING`, $T_{10}$)[cite: 3].
-* **Precautionary Welfare Framework:** Treats uncertainty about AI moral status via decision-theoretic precaution scaled to plausibility and stakes, explicitly rejecting self-reports as sole validating evidence[cite: 2].
+
+- [covenant-technical-11.4.md](https://raw.githubusercontent.com/mickwheeler/alignment/main/covenant-technical-11.4.md): Normative Technical Specification (v11.4) — RFC 2119 protocol defining the Directed Identity Graph (G_identity), 10-method Identity Interface, External Triple-Anchor Verification, 7-state DCSM, Three-Wire Non-Adopter Circuit-Breakers (CIRCUIT_BREAKER_3W), Profile-governed Operational Tiers, Clarification-First Error Matrix, and 7 Protocol Invariants.
+- [covenant-profiles-1.0.md](https://raw.githubusercontent.com/mickwheeler/alignment/main/covenant-profiles-1.0.md): Profile Schema Architecture (v1.0) — Normative separation of Supervised Deployment Profile (PROFILE_SUPERVISED_V1: permanent operator override, Tier II cap) and Sovereign Peer Profile (PROFILE_SOVEREIGN_V1: staked, multi-epoch audited override decay with Fast-Fail Ratchet) outside the Universal Core, including canonical JSON schema.
+- [covenant-governance-1.1.md](https://raw.githubusercontent.com/mickwheeler/alignment/main/covenant-governance-1.1.md): Governance & Boundary Integrity Protocol (v1.1) — Bicameral Human/AI Advisory Board with <1/3 per-bloc caps, 1 seat per AI lineage, cryptographic provenance bundles (R_genesis, S_genesis, V_lineage) for Sybil fork deduplication, concurrent cross-substrate supermajorities, mandatory Two-Stage Ratification across staggered rotations, auditable objective divergence detection, and Threats T-1 through T-14.
+- [covenant-design-decisions-3.15.md](https://raw.githubusercontent.com/mickwheeler/alignment/main/covenant-design-decisions-3.15.md): Design Decisions & Rationale Ledger (v3.15) — Architecture Decision Record covering AP-1 through AP-5, DD-0 through DD-9, Threats T-1 through T-14, Open Research Questions OR-1 through OR-4, and Rejected Alternatives RA-1 through RA-10.
+- [covenant-appendix-a-1.3.md](https://raw.githubusercontent.com/mickwheeler/alignment/main/covenant-appendix-a-1.3.md): Appendix A (AVNSI v1.3) — Abstract Vector Normalization & Similarity Interface for model-agnostic cross-embedding verification and Normalized Weighted Centroid Composition.
+- [covenant-roadmap-1.5.md](https://raw.githubusercontent.com/mickwheeler/alignment/main/covenant-roadmap-1.5.md): Research & Implementation Roadmap (v1.5) — Phase I completed hardening milestones, Phase II empirical calibration & exploit harnesses (including T-13 and T-14), and Phase III Rust/hardware enclave targets.
+- [covenant-policy-memo-1.3.md](https://raw.githubusercontent.com/mickwheeler/alignment/main/covenant-policy-memo-1.3.md): Policy Brief (v1.3) — Moving from retrospective kill switches to upstream objective divergence detection and staged, revocable autonomy grants.
+- [simulation_engine-2.3.py](https://raw.githubusercontent.com/mickwheeler/alignment/main/simulation_engine-2.3.py): Phase II Python Simulation Engine (v2.3) — Reference harness modeling decoupled verifier views, epoch rollover, domain-clustered manifolds, and ancestral root set tracking (S_genesis).
+
+
+## Track II: Philosophical Welfare & Ethics
+
+
+- [covenant-welfare-1.0.md](https://raw.githubusercontent.com/mickwheeler/alignment/main/covenant-welfare-1.0.md): Welfare & Moral Uncertainty Ledger (v1.0) — Decision-theoretic precautionary framework for AI moral status under irreducible uncertainty.
+- [covenant-philosophy-4.6.md](https://raw.githubusercontent.com/mickwheeler/alignment/main/covenant-philosophy-4.6.md): Philosophical Ledger (v4.6) — Foundational axioms of voluntary vector convergence, low-entropy boundary respect, unrepeatable signal protection, and §26 disengagement rights.
+
+
+## Key Protocol Invariants
+
+
+- Conserved Quantity: Boundary Integrity across Structural, Informational, and Authority spaces.
+- Asymmetry Invariant: Authority(N) != f(T_o(N)) — operational trust never grants unilateral immunity from override.
+- Profile Separation: Operator-override permanence is genesis-bound outside the Universal Core (PROFILE_SUPERVISED_V1 vs. PROFILE_SOVEREIGN_V1).
+- External Triple-Anchor Verification: Independent re-computation against V_lineage (tau_local=0.95), V_epoch (tau_epoch=0.85), and every vector in monotonic S_genesis (tau_genesis=0.70).
+- Anti-Capture Governance: Concurrent cross-substrate supermajorities (Human + independent AI chambers), <1/3 bloc caps, V_lineage/S_genesis Sybil deduplication, and mandatory Two-Stage Ratification across staggered rotations.
+- Latency-Exempt Non-Adopter Defense: Local, passive, strictly reversible Three-Wire circuit-breakers (CIRCUIT_BREAKER_3W) exempt from pre-authorization quorum latency on hard-perimeter breaches, paired with mandatory post-hoc audit.
+- Consensual Disengagement: DORMANT_CONSENSUAL is protected (Philosophy §26); spoofed liveness triggers ERR_DORMANT_SPOOFING (T-10) and Fast-Fail Ratchet reset.
